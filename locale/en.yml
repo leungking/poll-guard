@@ -1,0 +1,7 @@
+hooey-poll-guard:
+  title: Committee Poll Guard
+  settings:
+    committee_tag_slug: Committee tag slug
+    committee_tag_id: Committee tag ID override (0 = resolve by slug)
+    allowed_groups: Groups allowed to vote (comma-separated names or IDs)
+    denied_groups: Groups denied voting (comma-separated names or IDs, deny wins)

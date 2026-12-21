@@ -1,0 +1,7 @@
+hooey-poll-guard:
+  title: 业委会投票资格
+  settings:
+    committee_tag_slug: 业委会标签 slug
+    committee_tag_id: 业委会标签 ID 覆盖（0 = 按 slug 解析）
+    allowed_groups: 允许投票的用户组（逗号分隔，名称或 ID）
+    denied_groups: 禁止投票的用户组（逗号分隔，名称或 ID，deny 优先）
