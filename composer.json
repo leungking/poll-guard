@@ -1,1 +1,28 @@
-{"autoload":{"psr-4":{"Hooey\\PollGuard\\":"src/"}},"description":"Voting eligibility guard for committee polls: bars property, merchant and temp groups from voting in committee-tagged discussions.","extra":{"flarum-extension":{"icon":{"backgroundColor":"#6a1b9a","color":"#ffffff","name":"fas fa-gavel"},"title":"业委会投票资格"}},"license":"MIT","name":"leungking/poll-guard","require":{"flarum/core":"^2.1","flarum/tags":"^2.1","fof/polls":"^3.1","php":"^8.3"},"type":"flarum-extension","version":"1.1.0"}
+{
+  "autoload": {
+    "psr-4": {
+      "Hooey\\PollGuard\\": "src/"
+    }
+  },
+  "description": "Voting eligibility guard for committee polls: bars property, merchant and temp groups from voting in committee-tagged discussions.",
+  "extra": {
+    "flarum-extension": {
+      "icon": {
+        "backgroundColor": "#6a1b9a",
+        "color": "#ffffff",
+        "name": "fas fa-gavel"
+      },
+      "title": "业委会投票资格"
+    }
+  },
+  "license": "MIT",
+  "name": "leungking/poll-guard",
+  "require": {
+    "flarum/core": "^2.1",
+    "flarum/tags": "^2.1",
+    "fof/polls": "^3.1",
+    "php": "^8.3"
+  },
+  "type": "flarum-extension",
+  "version": "1.1.1"
+}

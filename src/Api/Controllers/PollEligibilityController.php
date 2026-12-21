@@ -120,6 +120,12 @@ class PollEligibilityController implements RequestHandlerInterface
             }
         }
 
+        foreach ($allowed as $groupId) {
+            if (! in_array($groupId, $granted, true)) {
+                $warnings[] = '用户组「'.($nameOf($groupId) ?? $groupId).'」在允许名单内，但缺少受限标签的投票授权（tag'.$tagId.'.discussion.polls.vote），flarum/tags 会先行拒绝，实际无法投票；请在后台标签权限中授予该组投票权限。';
+            }
+        }
+
         return new JsonResponse(['data' => [
             'committee_tag_id' => $tagId,
             'vote_grant_groups' => $listOf($granted),
