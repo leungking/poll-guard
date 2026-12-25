@@ -7,6 +7,7 @@ use Hooey\PollGuard\Api\Controllers\PollEligibilityController;
 
 return [
     new Extend\Locales(__DIR__.'/locale'),
+    (new Extend\Frontend('admin'))->js(__DIR__.'/js/admin.js'),
 
     // Tag/group IDs are resolved from these settings (slug/name based,
     // numeric override optional) — see PollGuardConfig. No site-specific
